@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>protolio website</title>
+  <link rel="stylesheet" href="./style.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+  <!--header section-->
+  <div class="header">
+    <nav class="nav-bar">
+      <a href="#" class="logo">Portfolio</a>
+      <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#service">Service</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!--home section -->
+  <section id="home">
+    <div class="home-info">
+      <h1> Hi, I'm <span>Anamika K</span></h1>
+      <h2>Python Django Full Stack Intern</h2>
+      <p>A Python Full Stack Developer is a software engineer skilled in building end-to-end web applications using Django, MySQL, HTML, and CSS.
+         They manage both the frontend and backend development — creating interactive, user-friendly interfaces with HTML, CSS, and JavaScript,
+          while handling server-side logic, database interactions, and API development using Django. MySQL serves as the database,
+           ensuring efficient data storage, management, and retrieval for dynamic web applications.</p>
+      <div class="btn-sec">
+        <a href="#" class="btn">Download CV</a>
+        <a href="#" class="btn bt">Let's Talks</a>
+        <div class="sol">
+          <a href="https://github.com/Anamikaami"><i class='bx bxl-github'></i></a>
+          <a href="http://linkedin.com/in/-anamika-k-"><i class='bx bxl-linkedin'></i></a>
+          <a href="https://www.instagram.com/anamika_aamiii_"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="home-img">
+      <div class="img-box">
+        <img src="./mypic.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!--about section -->
+
+  <section class="about">
+    <div id="about">
+      <div class="container">
+        <div class="row">
+          <div class="about-col-1">
+            <img src="./mypic1.jpg" alt="">
+          </div>
+          <div class="about-col-2">
+            <h1 class="sub-title" id="abt">About me</h1>
+            <p>I’m a passionate Python Django Full Stack Developer and an Electronics and communication engineering graduate with
+              hands-on experience in building dynamic and responsive web applications. As a Python Full stack intern, I have
+              worked extensively with Django, Html, Css, and MySQL, developing full-stack projects that
+              emphasize performance, scalability, and user experience.
+
+              <br> <br>I enjoy problem-solving, writing clean and efficient code, and continuously learning new
+              technologies to enhance my skills. My goal is to create impactful digital experiences while staying
+              updated with industry <br><br>
+            </p>
+
+            <div class="tab-title">
+              <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+              <p class="tab-links" onclick="opentab('experience')">Experience</p>
+              <p class="tab-links" onclick="opentab('education')">Education</p>
+            </div>
+            <div class="tab-contents active-tabs" id="skills">
+              <ul>
+                <li><span>Front-End Development</span><br>Building interactive and responsive UI/UX using <br>
+                  HTML,CSS,JavaScript,Bootstrap.</li>
+                <li><span>Back-End Development </span><br> Creating robust server-side applications with django,<br>
+                 React.js</li>
+                <li><span>Database Management </span><br>Working with MySQL</li>
+                <li><span>Version Control & Deployment</span> Using Git/GitHub</li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="experience">
+              <ul>
+                <li><span>Python Django Full Stack Intern</span> <br>Luminar TechnoLab 2025<br>Developed
+                  full-stack applications using the Python Django.<br></li>
+                <li><span>Front-End Development</span><br> Built responsive UIs with HTML,CSS,JavaScript,Bootstrap</li>
+                <li><span>Version Control & Deployment</span> <br>Used Git & GitHub </li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="education">
+              <ul>
+                <li><span>Electronics and Communication Engineer</span> <br>APJ Abdul Kalam Technological University, KMCT College |
+                  2021 – 2025<br>Focused on software development, database management, and web technologies.
+                  <br>Developed academic projects in Electronics and software <br>Gained strong problem-solving and
+                  logical thinking skills</li>
+                <li><span>Front-End Development</span><br>luminar Techno lab</li>
+                <li><span>Version Control & Deployment</span><br>Git & GitHub</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--service section-->
+  <section class="service">
+    <div id="service">
+      <div class="service-info">
+        <h1 class="sub-title">My service</h1>
+        <div class="service-list">
+          <div>
+            <i class="fa-solid fa-code"></i>
+            <h2>Front-End Development</h2>
+            <p>Building interactive and responsive UI/UX using <br> React.js,Bootstrap.</p>
+            <a href="#">Learn More</a>
+          </div>
+          <div>
+            <i class="fa-solid fa-crop-simple"></i>
+            <h2>Back-End Development</h2>
+            <p>Creating robust server-side applications with <br> React.js</p>
+                <a href="#">Learn More</a>
+          </div>
+          <div>
+            <i class="fa-brands fa-app-store"></i>
+            <h2>Database Management</h2>
+            <p>Working with MySQL 
+              </p>
+            <a href="#">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--portfolio section -->
+
+  <!-- <setion id="portfolio">
+    <div class="portfolio">
+      <div class="portfolio-info">
+        <h2 class="sub-title">My Portfolio</h2>
+        <div class="work-list">
+          <div class="work">
+            <img src="./fur.jpg">
+            <div class="layer">
+              <h3>Apple Clone</h3>
+              <p>An Apple clone is a replica of Apple's website, products, or user interface, designed to mimic the
+                sleek design, smooth functionality, and premium experience of Apple's ecosystem. </p>
+              <div>
+                <a href="https://anamikaami.github.io/furniture/"><i class="fa-brands fa-square-github"></i></a>  
+                <a href="Anamikaami/furniture"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="work">
+            <img src="./images/facebook.png" alt="">
+            <div class="layer">
+              <h3>Old Facebook</h3>
+              <p>The old Facebook login page featured a simple blue-and-white design with the Facebook logo at the top.
+              </p>
+              <div>
+                <a href=" https://mohammedshanid8428.github.io/old-facebook/"><i class="fa-brands fa-square-github"></i></a>
+                <a href="https://github.com/mohammedShanid8428/old-facebook"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+
+          </div>
+          <div class="work">
+            <img src="./images/parallax.jpg" alt="">
+            <div class="layer">
+              <h3>Parallax Website</h3>
+              <p>A parallax website is a modern web design style that uses scrolling effects to create an illusion of
+                depth and movement. As users scroll, creating a dynamic and engaging experience.</p>
+              <div>
+                <a href= "https://mohammedshanid8428.github.io/parallax/"><i class="fa-brands fa-square-github"></i></a>
+                <a href="https://github.com/mohammedShanid8428/parallax"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="see-more">See More</a>
+      </div>
+    </div>
+  </setion> -->
+
+  <!--contact secition-->
+
+  <section id="contact">
+    <div class="contact">
+      <div class="contact-info">
+        <h2 class="sub-title">Contact Me</h2>
+        <div class="contact-section">
+          <p class="p1"><i class="fa-solid fa-envelope"></i>anamikaaami389@gmail.com</p>
+          <p class="p1"><i class="fa-solid fa-phone"></i>773612266x</p>
+          <div class="left-contact">
+            <h2>Feel free to reach out!</h2>
+            <p>I'm always open to exciting project,collaboration,and networking</p>
+            <h4>Lets bulid something great together!</h4>
+            <div class="social-icon">
+              <h3>Follow Me</h3>
+              <p class="h3p">Stay connected and explore my latest work</p>
+              <a href="https://www.instagram.com/anamika_aamiii_"><i class="fa-brands fa-square-instagram"></i></a>
+              <a href="http://linkedin.com/in/-anamika-k-"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            <div class="btn-sec">
+              <a href="#" class="btn btn2">Download CV</a>
+              <a href="#" class="btn bt">Hire Me</a>
+            </div>/
+          </div>
+          <div class="right-contact">
+            <form action="#">
+              <div class="input-box">
+                <input type="text" name="Name" placeholder="Your Name" required>
+                <input type="number" name="ph no" placeholder="Phone Number" required>
+              </div>
+              <div class="input-box">
+                <input type="email" name="email." placeholder="Email Address" required>
+                <input type="text" name="email-address" placeholder="Email Subject" required>
+              </div>
+              <textarea name="message" rows="6" placeholder="Your message"></textarea><br>
+              <button type="submit" class="btn btn2 ">Send Message</button>
+            </form>
+
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>Copyright <span>@</span> Anamika K. With a lots of <i class="fa-solid fa-heart"></i> by anamika </p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    var tablinks = document.getElementsByClassName('tab-links')
+    var tabcontents = document.getElementsByClassName('tab-contents')
+
+    function opentab(tabname) {
+      for (tablink of tablinks) {
+        tablink.classList.remove("active-link");
+      }
+      for (tabcontent of tabcontents) {
+        tabcontent.classList.remove("active-tab");
+      }
+      event.currentTarget.classList.add("active-link")
+      document.getElementById(tabname).classList.add("active-tab")
+    }
+  </script>
+
+
+</body>
+
+</html>
